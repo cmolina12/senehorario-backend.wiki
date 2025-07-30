@@ -71,7 +71,7 @@ This request queries the backend for all available sections of the course “Log
     "seatsavail": "8",
     "campus": "CAMPUS PRINCIPAL"
   }
-  // ...more sections
+  // ... more sections
 ]
 ```
 
