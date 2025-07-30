@@ -32,46 +32,109 @@ Once started, the backend will be available at `http://localhost:8080`.
 To confirm your Senéhorario backend is functioning correctly, try fetching course data with the following command:
 
 ```bash
-curl 'http://localhost:8080/api/courses?nameInput=IIND3221'
+curl 'http://localhost:8080/api/courses?nameInput=IIND2501'
 ```
 
-This request queries the backend for all available sections of the course “Logística” (IIND3221). A successful response should return a JSON array containing detailed information about each section, including NRC, credits, instructors, schedule, and seat availability.
+This request queries the backend for all available sections of the course “Modelado en Optimización” (IIND2501). A successful response should return a JSON array with detailed information for each section, including NRC, credits, instructors, schedule, and seat availability.
 
 **Sample response:**
+
 ```json
 [
   {
-    "llave": "11060202519",
-    "nrc": "11060",
-    "course": "3221",
-    "section": "1",
+    "llave": "77397202520",
+    "nrc": "77397",
+    "course": "2501",
+    "section": "A",
     "credits": "3",
-    "title": "LOGÍSTICA",
-    "maxenrol": "70",
-    "enrolled": "62",
-    "term": "202519",
+    "title": "MODELADO EN OPTIMIZACIÓN",
+    "maxenrol": "40",
+    "enrolled": "33",
+    "term": "202520",
     "schedules": [
       {
-        "time_ini": "0900",
-        "time_fin": "1050",
-        "classroom": ".B_401",
+        "time_ini": "0630",
+        "time_fin": "0750",
+        "classroom": "- -",
         "m": "M",
         "j": "J",
-        "date_ini": "2025-06-03 00:00:00",
-        "date_fin": "2025-07-26 00:00:00",
-        "building": ".Bloque B"
+        "date_ini": "2025-08-04 00:00:00",
+        "date_fin": "2025-11-29 00:00:00",
+        "building": "- -"
       }
     ],
     "instructors": [
       {
-        "name": "MARTINEZ CONTRERAS JOHANA MILENA",
+        "name": "CASTRO TORRES SOFIA VALENTINA",
         "ind": "Y"
       }
     ],
-    "seatsavail": "8",
+    "seatsavail": "7",
+    "campus": "CAMPUS PRINCIPAL"
+  },
+  {
+    "llave": "77698202520",
+    "nrc": "77698",
+    "course": "2501",
+    "section": "B",
+    "credits": "3",
+    "title": "MODELADO EN OPTIMIZACIÓN",
+    "maxenrol": "40",
+    "enrolled": "36",
+    "term": "202520",
+    "schedules": [
+      {
+        "time_ini": "1530",
+        "time_fin": "1650",
+        "classroom": "- -",
+        "i": "I",
+        "v": "V",
+        "date_ini": "2025-08-04 00:00:00",
+        "date_fin": "2025-11-29 00:00:00",
+        "building": "- -"
+      }
+    ],
+    "instructors": [
+      {
+        "name": "MEDAGLIA GONZALEZ ANDRES LEONARDO",
+        "ind": "Y"
+      }
+    ],
+    "seatsavail": "4",
+    "campus": "CAMPUS PRINCIPAL"
+  },
+  {
+    "llave": "77699202520",
+    "nrc": "77699",
+    "course": "2501",
+    "section": "C",
+    "credits": "3",
+    "title": "MODELADO EN OPTIMIZACIÓN",
+    "maxenrol": "42",
+    "enrolled": "42",
+    "term": "202520",
+    "schedules": [
+      {
+        "time_ini": "0930",
+        "time_fin": "1050",
+        "classroom": "- -",
+        "i": "I",
+        "v": "V",
+        "date_ini": "2025-08-04 00:00:00",
+        "date_fin": "2025-11-29 00:00:00",
+        "building": "- -"
+      }
+    ],
+    "instructors": [
+      {
+        "name": "GOMEZ CASTRO CAMILO HERNANDO",
+        "ind": "Y"
+      }
+    ],
+    "seatsavail": "0",
     "campus": "CAMPUS PRINCIPAL"
   }
-  // ... more sections
+  // ...more sections
 ]
 ```
 
