@@ -1,4 +1,4 @@
-Welcome to the Flowplan Backend Wiki. Use this page as your starting point for all documentation. Below you’ll find quick links to every major section.
+Welcome to the Senéhorario Backend Wiki. Use this page as your starting point for all documentation. Below you’ll find quick links to every major section.
 
 ## Index
 - [Overview](Overview)
