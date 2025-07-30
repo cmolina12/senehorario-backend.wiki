@@ -1,5 +1,3 @@
-# Overview
-
 **What is Senéhorario?**  
 Senéhorario is a web application built for students at Universidad de los Andes. It uses the university’s public course selection API to let users pick multiple course sections and instantly generate plausible schedules with a fast backtracking algorithm.
 
